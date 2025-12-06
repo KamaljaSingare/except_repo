@@ -17,11 +17,10 @@ df=df.withColumn("Customer ID",col("Customer ID").cast("int"))
 # print(df)
 #df.describe().show()
 
-
-
 df.createOrReplaceTempView("kamal")
 # df=df.withColumn("Sales",f.col("Sales").cast("Double"))
 # print(df)
+
 spark.sql("describe kamal").show()
 
 #1. Find top 5 customers by total sales
@@ -37,3 +36,5 @@ FROM kamal
 #     order by total
 #     desc limit 5
 #     """).show()
+
+print('hello')
